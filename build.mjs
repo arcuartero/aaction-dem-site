@@ -1238,7 +1238,7 @@ ${chips.length ? `<div class="gm__chips">${chips.map((x) => tag(x)).join('')}</d
     const h2s = it.filter((x) => x.k === 'h2'); const h3i = it.map((x, i) => x.k === 'h3' ? i : -1).filter((i) => i >= 0);
     const cards = h3i.map((i, n) => ({ h: it[i], ps: it.slice(i + 1, h3i[n + 1] ?? it.length).filter((x) => x.k === 'p') }));
     return `<section class="chero"><div class="wrap chero__in">
-  <div class="chero__txt">${tag(h1)}${tag(intro, 'chero__lead')}
+  <div class="chero__txt">${tag(h1)}${tag(intro, 'chero__lead')}<p class="chero__lead chero__lead--2">Remplissez le formulaire pour recevoir un devis gratuit et sans engagement : un conseiller étudie votre projet et vous propose la formule la plus adaptée, du lundi au vendredi.</p>
     <p class="chero__call"><a href="tel:${site.phone.replace(/\s/g, '')}">${ic.phone} ${tel ? tx(tel.v) : site.phoneDisplay}</a></p>
     <p class="chero__call"><a href="mailto:${site.email}">${mail ? tx(mail.v) : site.email}</a></p>
     ${soc ? `<p class="chero__soc">${soc.v}</p><ul class="social social--dark">${site.social.map((x) => `<li><a href="${x.href}" rel="noopener" target="_blank" aria-label="Aaction Dem sur ${x.name}">${socialIc[x.name]}</a></li>`).join('')}</ul>` : ''}</div>
