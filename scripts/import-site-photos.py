@@ -36,6 +36,8 @@ PHOTOS = {
     'famille-demenagement':      ('particulier-hero-2026.webp', None, .5, 1536),  # famille avec cartons Aaction Dem (2026-11)
     # Relocation (Entreprise) : déménageur Aaction Dem entrant avec un carton, collègue au camion (photo fournie 2026-11-28)
     'relocation-collaborateur':  ('relocation-2026.webp', 3/2, .5, 1536),
+    # Transfert d'archives (Entreprise) : déménageur Aaction Dem rangeant des boîtes d'archives (photo fournie 2026-11-28)
+    'transfert-archives':        ('transfert-archives-2026.webp', 3/2, .5, 1536),
     'demenagement-metz':         ('cd448d_d325539bdac245539ea39928a3faf0fe~mv2.jpg', 3/2, .5, 1536),
     # Hero Thionville : photo fournie (déménageur portant des cartons Aaction Dem dans une rue commerçante)
     'demenagement-thionville':   ('thionville-hero-2026.webp', None, .5, 1536),  # version t-shirt rouge (2026-11)

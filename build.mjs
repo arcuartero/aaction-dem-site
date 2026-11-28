@@ -948,7 +948,7 @@ await simple('/politique-de-cookies/', 'Politique de cookies | Aaction Dem', 'Po
     'Préparation du mobilier et transport sécurisé': 'faq-hero', 'Des services utiles en plus du déménagement': 'monte-meuble',
     // Entreprise : « Construisons ensemble votre transfert » (photos de la nouvelle web, celles de Wix venant de sa banque d'images)
     'Transfert administratif': 'entreprise', 'Transfert industriel': 'demenagement-piano', 'Transfert informatique': 'emballage-protection',
-    "Transfert d'archives": 'faq-hero', 'Relocation': 'relocation-collaborateur', 'Transfert de matériel spécifique': 'monte-meuble-rue'
+    "Transfert d'archives": 'transfert-archives', 'Relocation': 'relocation-collaborateur', 'Transfert de matériel spécifique': 'monte-meuble-rue'
   };
   // Boutons de l'en-tête repris de l'ancien site (sinon « Devis gratuit »)
   // Pages sans en-tête (ni photo ni bouton) : seulement le H1, puis le contenu (demande du client)
