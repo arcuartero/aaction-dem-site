@@ -266,3 +266,9 @@ document.querySelectorAll('form.form[data-next]').forEach((f) => {
   if (current) apply(current);
   else if (!dlg.hasAttribute('data-noauto')) open();
 })();
+
+// Bouton « Devis gratuit » flottant (mobile) : le texte se replie après quelques secondes, puis l'icône s'anime
+(() => {
+  const b = document.querySelector('.mbar__devis');
+  if (b) setTimeout(() => b.classList.add('is-mini'), 4000);
+})();

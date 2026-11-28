@@ -199,7 +199,7 @@ const footer = `
     <span>© ${new Date().getFullYear()} Aaction Dem – Membre du réseau Les Gentlemen du Déménagement</span></div></div>
 </footer>
 <form name="rappel" method="POST" action="${site.formAction}" data-netlify="true" netlify-honeypot="bot-field" hidden aria-hidden="true"><input type="hidden" name="form-name" value="rappel"><input name="telephone"><input name="page"><input name="reouverture"><input name="bot-field"></form>
-<div class="mbar"><a href="tel:${site.phone.replace(/\s/g, '')}" data-hours-check>Appeler</a><a href="/contact/">Devis gratuit</a></div>`;
+<div class="mbar"><a class="mbar__call" href="tel:${site.phone.replace(/\s/g, '')}" data-hours-check aria-label="Appeler Aaction Dem">${ic.phone}</a><a class="mbar__devis" href="/contact/" aria-label="Devis gratuit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span>Devis gratuit</span></a></div>`;
 
 const crumbsHtml = (trail) => `<nav class="crumbs" aria-label="Fil d’Ariane"><ol>${trail.map((t, i) => i === trail.length - 1 ? `<li aria-current="page">${t.name}</li>` : `<li><a href="${t.href}">${t.name}</a></li>`).join('')}</ol></nav>`;
 

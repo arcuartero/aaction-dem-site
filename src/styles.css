@@ -415,14 +415,20 @@ b,strong,th{font-weight:700}
 /* Aucun bouton arrondi sur le site */
 button,.btn,[type=submit]{border-radius:0}
 
-/* Mobile sticky call bar */
+/* Mobile : boutons flottants à droite (appel + devis), le texte du devis se replie puis l'icône s'anime */
 .mbar{display:none}
 @media (max-width:760px){
-  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:60;box-shadow:0 -4px 16px rgba(0,0,0,.15)}
-  .mbar a{padding:.95rem;text-align:center;font-weight:700;font-size:.85rem;text-decoration:none;color:#fff;background:var(--green)}
-  .mbar a+a{background:var(--cta)}
-  body{padding-bottom:52px}
+  .mbar{display:flex;flex-direction:column;align-items:flex-end;gap:.7rem;position:fixed;right:.9rem;bottom:calc(.9rem + env(safe-area-inset-bottom));z-index:60;pointer-events:none}
+  .mbar a{pointer-events:auto;display:flex;align-items:center;justify-content:center;height:56px;min-width:56px;border-radius:28px;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+  .mbar svg{width:24px;height:24px;flex:none}
+  .mbar__call{background:var(--green)}
+  .mbar__devis{background:var(--cta);padding:0 16px}
+  .mbar__devis span{display:inline-block;overflow:hidden;white-space:nowrap;max-width:9rem;margin-left:.55rem;opacity:1;transition:max-width .6s cubic-bezier(.6,0,.3,1),margin .6s cubic-bezier(.6,0,.3,1),opacity .3s}
+  .mbar__devis.is-mini span{max-width:0;margin-left:0;opacity:0}
+  .mbar__devis.is-mini svg{animation:mbar-wiggle 4s ease-in-out 1s infinite;transform-origin:50% 60%}
 }
+@keyframes mbar-wiggle{0%,72%,100%{transform:none}76%{transform:rotate(-14deg) scale(1.12)}80%{transform:rotate(12deg) scale(1.12)}84%{transform:rotate(-9deg) scale(1.08)}88%{transform:rotate(6deg)}92%{transform:rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){.mbar__devis span{transition:none}.mbar__devis.is-mini svg{animation:none}}
 /* Bandeau note Google (page Avis) */
 .gband{background:#fff;border-bottom:1px solid #eee;padding:2.2rem 0}
 .gband__in{display:flex;align-items:center;justify-content:space-between;gap:1.5rem 2.5rem;flex-wrap:wrap}
@@ -677,7 +683,7 @@ html.cc-lock{overflow:hidden}
 .ccfab:hover{transform:translateY(-2px) rotate(-12deg);background:var(--cta);color:#fff}
 .ccfab:focus-visible{outline:3px solid rgba(250,91,74,.45);outline-offset:2px}
 @media print{.ccfab{display:none}}
-@media (max-width:760px){.ccfab{left:.75rem;bottom:calc(3.4rem + .75rem);width:44px;height:44px}.ccfab svg{width:25px;height:25px}}
+@media (max-width:760px){.ccfab{left:.75rem;bottom:calc(.9rem + env(safe-area-inset-bottom));width:44px;height:44px}.ccfab svg{width:25px;height:25px}}
 
 /* Montserrat Bold est plus large : sur petits écrans, les longs mots se coupent au lieu de déborder */
 h1,h2,h3{overflow-wrap:break-word}
