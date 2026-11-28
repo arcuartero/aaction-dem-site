@@ -821,7 +821,7 @@ ul.plain li{margin-bottom:.5rem}
 .gm__info{display:flex;flex-direction:column;gap:1.2rem}
 .gm__rows{list-style:none;margin:0;padding:2rem 2.2rem;background:#fff;border:1px solid var(--line);display:grid;gap:1.8rem;flex:1;align-content:center}
 .gm__row{display:flex;gap:1.3rem;align-items:center}
-.gm__ic{width:60px;height:60px;flex:none;display:grid;place-items:center;background:var(--pink);color:var(--cta)}
+.gm__ic{width:60px;height:60px;flex:none;display:grid;place-items:center;background:#fff;border:2px solid var(--cta);color:var(--cta)}
 .gm__ic svg{width:28px;height:28px}
 .gm__row p{margin:0;line-height:1.5}
 .gm__row .gm__t{margin-bottom:.2rem;font-size:1.05rem}
