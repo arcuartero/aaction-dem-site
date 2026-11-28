@@ -34,6 +34,8 @@ PHOTOS = {
     'equipe-gentlemen':          ('equipe-aaction-2026.webp', 3/2, .5, 1536),  # équipe de 3, t-shirts rouges, camion et utilitaire (photo fournie 2026-11-28)
     # Hero Particulier : photo fournie (famille heureuse avec cartons Les Gentlemen)
     'famille-demenagement':      ('particulier-hero-2026.webp', None, .5, 1536),  # famille avec cartons Aaction Dem (2026-11)
+    # Relocation (Entreprise) : déménageur Aaction Dem entrant avec un carton, collègue au camion (photo fournie 2026-11-28)
+    'relocation-collaborateur':  ('relocation-2026.webp', 3/2, .5, 1536),
     'demenagement-metz':         ('cd448d_d325539bdac245539ea39928a3faf0fe~mv2.jpg', 3/2, .5, 1536),
     # Hero Thionville : photo fournie (déménageur portant des cartons Aaction Dem dans une rue commerçante)
     'demenagement-thionville':   ('thionville-hero-2026.webp', None, .5, 1536),  # version t-shirt rouge (2026-11)

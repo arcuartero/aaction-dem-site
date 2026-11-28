@@ -239,6 +239,14 @@
       "source": "site",
       "alt": "Déménageur Aaction Dem portant un carton « Déménageurs de vies »",
       "prompt": ""
+    },
+    {
+      "name": "relocation-collaborateur",
+      "format": "webp",
+      "size": "1536x1024",
+      "source": "site",
+      "alt": "Déménageur Aaction Dem entrant dans un logement avec un carton, un collègue décharge l’utilitaire",
+      "prompt": ""
     }
   ]
 }
