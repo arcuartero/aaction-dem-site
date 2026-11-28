@@ -877,3 +877,6 @@ ul.plain li{margin-bottom:.5rem}
 .cols2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 4rem;font-size:1.05rem;line-height:1.75}
 .cols2 p{margin:0}
 @media (max-width:860px){.cols2{grid-template-columns:1fr}}
+/* Page sans en-tête : H1 seul en haut de la première section */
+.ptop{margin-bottom:2rem}
+.ptop h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;text-transform:uppercase;color:var(--red,#d9402b);margin:0}

@@ -951,6 +951,8 @@ await simple('/politique-de-cookies/', 'Politique de cookies | Aaction Dem', 'Po
     "Transfert d'archives": 'faq-hero', 'Relocation': 'famille-demenagement', 'Transfert de matériel spécifique': 'monte-meuble-rue'
   };
   // Boutons de l'en-tête repris de l'ancien site (sinon « Devis gratuit »)
+  // Pages sans en-tête (ni photo ni bouton) : seulement le H1, puis le contenu (demande du client)
+  const NO_HERO = ['/services-demenagement/'];
   const HERO_CTAS = { '/entreprise/': [['Demande de devis', '#devis', 'btn--white'], ['Ou laissez-nous vous rappeler', '/contact/', 'btn--ghost']] };
   // Côté de la première photo à côté d'un texte (1 = photo à gauche, comme sur l'ancien site)
   const FIRST_SIDE = { '/entreprise/': 1, '/qui-sommes-nous/': 1 };
@@ -1220,6 +1222,12 @@ ${chips.length ? `<div class="gm__chips">${chips.map((x) => tag(x)).join('')}</d
       if (isReviews(blocksOut[i]) || (cur !== prev && cur !== next) || !/^<section class="sec[ "]/.test(blocksOut[i])) continue;
       const pick = ['white', 'cream', 'pink'].find((k) => k !== prev && k !== next);
       blocksOut[i] = blocksOut[i].replace(/^<section class="sec[^"]*"/, (m) => m.replace(/ ?sec--(cream|pink|green)/g, '').replace('class="sec', `class="sec${BG[pick]}`));
+    }
+    if (NO_HERO.includes(p)) {
+      const top = `<div class="ptop">${pre.map((x) => tag(x, 'hero__kicker')).join('')}${tag(hero.h)}${subs.map((s) => tag(s, 'phero__sub')).join('')}</div>${heroP.map((x) => tag(x)).join('')}`;
+      if (blocksOut[0]?.startsWith('<section class="sec')) blocksOut[0] = blocksOut[0].replace('<div class="wrap">', `<div class="wrap">${top}`);
+      else blocksOut.unshift(`<section class="sec"><div class="wrap">${top}</div></section>`);
+      html = '';
     }
     return { html: html + blocksOut.join('\n'), secs };
   };
