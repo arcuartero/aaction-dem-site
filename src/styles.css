@@ -419,10 +419,10 @@ button,.btn,[type=submit]{border-radius:0}
 .mbar{display:none}
 @media (max-width:760px){
   .mbar{display:flex;flex-direction:column;align-items:flex-end;gap:.7rem;position:fixed;right:.9rem;bottom:calc(.9rem + env(safe-area-inset-bottom));z-index:60;pointer-events:none}
-  .mbar a{pointer-events:auto;display:flex;align-items:center;justify-content:center;height:56px;min-width:56px;border-radius:28px;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+  .mbar a{pointer-events:auto;display:flex;align-items:center;justify-content:center;height:56px;min-width:56px;border-radius:0;background:#fff;border:2px solid var(--cta);color:var(--cta);text-decoration:none;font-weight:700;font-size:.9rem;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
   .mbar svg{width:24px;height:24px;flex:none}
-  .mbar__call{background:var(--green)}
-  .mbar__devis{background:var(--cta);padding:0 16px}
+  .mbar__call{width:56px}
+  .mbar__devis{padding:0 14px}
   .mbar__devis span{display:inline-block;overflow:hidden;white-space:nowrap;max-width:9rem;margin-left:.55rem;opacity:1;transition:max-width .6s cubic-bezier(.6,0,.3,1),margin .6s cubic-bezier(.6,0,.3,1),opacity .3s}
   .mbar__devis.is-mini span{max-width:0;margin-left:0;opacity:0}
   .mbar__devis.is-mini svg{animation:mbar-wiggle 4s ease-in-out 1s infinite;transform-origin:50% 60%}
