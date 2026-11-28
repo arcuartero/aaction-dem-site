@@ -42,7 +42,7 @@ PHOTOS = {
     'transfert-industriel':      ('transfert-industriel-2026.webp', 3/2, .5, 1536),
     # Transfert informatique (Entreprise) : déménageur Aaction Dem emballant des ordinateurs portables (photo fournie 2026-11-28)
     'transfert-informatique':    ('transfert-informatique-2026.webp', 3/2, .5, 1536),
-    # Garde-meuble : photos fournies 2026-11-28 (caméra de surveillance, box avec mobilier protégé, chariot dans l'allée des box)
+    # Garde-meuble : photos fournies 2026-11-28 (caméra de surveillance, box avec mobilier protégé — version t-shirt rouge, chariot dans l'allée des box)
     'gm-surveillance':           ('gm-camera-2026.webp', None, .5, 1448),
     'gm-box-mobilier':           ('gm-box-2026.webp', None, .5, 1448),
     'gm-chariot':                ('gm-chariot-2026.webp', None, .5, 1448),
