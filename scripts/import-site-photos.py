@@ -26,12 +26,12 @@ PHOTOS = {
     # Équipe devant les camions : photo fournie 2026 (t-shirts verts Aaction Dem)
     'equipe-demenageurs':        ('equipe-camions-2026.webp', 3/2, .55, 1536),
     'visite-technique':          ('cd448d_879b48ecb40949a7b1bce39b5bee32f2~mv2.png', 3/2, .5, 1536),
-    'demenagement-longwy':       ('equipe-gentlemen-2026.webp', 3/2, .5, 1536),  # équipe t-shirts rouges (2026-11)
+    'demenagement-longwy':       ('equipe-aaction-2026.webp', 3/2, .5, 1536),  # équipe de 3, t-shirts rouges, camion et utilitaire (photo fournie 2026-11-28)
     # Hero Piano : photo fournie (équipe Aaction Dem déplaçant un piano droit)
     'demenagement-piano':        ('piano-hero-2026.webp', None, .5, 1536),  # équipe t-shirts rouges (photo fournie 2026-11)
     'vente-materiel':            ('cd448d_dc45dc540b0743d7be7110a2b48a987b~mv2.jpg', 3/2, .6, 1000),
     'protection-mobilier':       ('cd448d_7d59b80511524dec85d8de70d7ea7d5f~mv2.jpg', 3/2, .5, 1000),
-    'equipe-gentlemen':          ('equipe-gentlemen-2026.webp', 3/2, .5, 1536),  # version t-shirts rouges (2026-11)
+    'equipe-gentlemen':          ('equipe-aaction-2026.webp', 3/2, .5, 1536),  # équipe de 3, t-shirts rouges, camion et utilitaire (photo fournie 2026-11-28)
     # Hero Particulier : photo fournie (famille heureuse avec cartons Les Gentlemen)
     'famille-demenagement':      ('particulier-hero-2026.webp', None, .5, 1536),  # famille avec cartons Aaction Dem (2026-11)
     'demenagement-metz':         ('cd448d_d325539bdac245539ea39928a3faf0fe~mv2.jpg', 3/2, .5, 1536),
