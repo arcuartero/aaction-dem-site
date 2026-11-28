@@ -263,6 +263,14 @@
       "source": "site",
       "alt": "Déménageurs Aaction Dem chargeant une machine industrielle dans un camion à hayon",
       "prompt": ""
+    },
+    {
+      "name": "transfert-informatique",
+      "format": "webp",
+      "size": "1536x1024",
+      "source": "site",
+      "alt": "Déménageur Aaction Dem rangeant des ordinateurs portables dans un carton à compartiments",
+      "prompt": ""
     }
   ]
 }

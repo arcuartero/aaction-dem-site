@@ -949,7 +949,7 @@ await simple('/politique-de-cookies/', 'Politique de cookies | Aaction Dem', 'Po
     'Déménagement de maison et d’appartement': 'visite-technique', 'Déménagement de bureaux et de locaux': 'entreprise',
     'Préparation du mobilier et transport sécurisé': 'faq-hero', 'Des services utiles en plus du déménagement': 'monte-meuble',
     // Entreprise : « Construisons ensemble votre transfert » (photos de la nouvelle web, celles de Wix venant de sa banque d'images)
-    'Transfert administratif': 'entreprise', 'Transfert industriel': 'transfert-industriel', 'Transfert informatique': 'emballage-protection',
+    'Transfert administratif': 'entreprise', 'Transfert industriel': 'transfert-industriel', 'Transfert informatique': 'transfert-informatique',
     "Transfert d'archives": 'transfert-archives', 'Relocation': 'relocation-collaborateur', 'Transfert de matériel spécifique': 'monte-meuble-rue'
   };
   // Boutons de l'en-tête repris de l'ancien site (sinon « Devis gratuit »)
