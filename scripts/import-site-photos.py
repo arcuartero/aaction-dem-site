@@ -42,6 +42,10 @@ PHOTOS = {
     'transfert-industriel':      ('transfert-industriel-2026.webp', 3/2, .5, 1536),
     # Transfert informatique (Entreprise) : déménageur Aaction Dem emballant des ordinateurs portables (photo fournie 2026-11-28)
     'transfert-informatique':    ('transfert-informatique-2026.webp', 3/2, .5, 1536),
+    # Garde-meuble : photos fournies 2026-11-28 (caméra de surveillance, box avec mobilier protégé, chariot dans l'allée des box)
+    'gm-surveillance':           ('gm-camera-2026.webp', None, .5, 1448),
+    'gm-box-mobilier':           ('gm-box-2026.webp', None, .5, 1448),
+    'gm-chariot':                ('gm-chariot-2026.webp', None, .5, 1448),
     'demenagement-metz':         ('cd448d_d325539bdac245539ea39928a3faf0fe~mv2.jpg', 3/2, .5, 1536),
     # Hero Thionville : photo fournie (déménageur portant des cartons Aaction Dem dans une rue commerçante)
     'demenagement-thionville':   ('thionville-hero-2026.webp', None, .5, 1536),  # version t-shirt rouge (2026-11)

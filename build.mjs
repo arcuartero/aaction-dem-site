@@ -969,7 +969,7 @@ await simple('/politique-de-cookies/', 'Politique de cookies | Aaction Dem', 'Po
   const HERO_IMG = { '/': 'hero-demenageur', '/services-demenagement/': 'equipe-demenageurs', '/qui-sommes-nous/': 'equipe-formulaire', '/avis/': 'avis-clients', '/particulier/': 'famille-demenagement' };
   const POOL = {
     '/': ['equipe-gentlemen', 'faq-hero'], '/particulier/': ['emballage-protection', 'equipe-gentlemen', 'protection-mobilier'],
-    '/entreprise/': ['camion-centre-ville', 'visite-technique'], '/garde-meuble/': ['demenagement-piano', 'protection-mobilier', 'faq-hero'],
+    '/entreprise/': ['camion-centre-ville', 'visite-technique'], '/garde-meuble/': ['gm-surveillance', 'gm-box-mobilier', 'gm-chariot'],
     '/monte-meubles-demenagement/': ['monte-meuble-rue', 'camion-centre-ville', 'equipe-gentlemen'], '/demenagement-metz/': ['camion-centre-ville', 'protection-mobilier', 'equipe-gentlemen'],
     '/demenagement-thionville/': ['faq-hero', 'protection-mobilier', 'equipe-gentlemen'], '/demenagement-luxembourg/': ['protection-mobilier', 'equipe-gentlemen'],
     '/demenagement-longwy/': ['longwy-ville-haute', 'protection-mobilier', 'equipe-gentlemen'], '/demenagement-piano/': ['protection-mobilier', 'equipe-gentlemen'],

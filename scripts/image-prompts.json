@@ -271,6 +271,30 @@
       "source": "site",
       "alt": "Déménageur Aaction Dem rangeant des ordinateurs portables dans un carton à compartiments",
       "prompt": ""
+    },
+    {
+      "name": "gm-surveillance",
+      "format": "webp",
+      "size": "1448x1086",
+      "source": "site",
+      "alt": "Caméra de vidéosurveillance au-dessus des box en bois du garde-meuble",
+      "prompt": ""
+    },
+    {
+      "name": "gm-box-mobilier",
+      "format": "webp",
+      "size": "1448x1086",
+      "source": "site",
+      "alt": "Mobilier protégé par une couverture dans un box de garde-meuble",
+      "prompt": ""
+    },
+    {
+      "name": "gm-chariot",
+      "format": "webp",
+      "size": "1448x1086",
+      "source": "site",
+      "alt": "Déménageur transportant des cartons sur un diable dans l’allée des box",
+      "prompt": ""
     }
   ]
 }
