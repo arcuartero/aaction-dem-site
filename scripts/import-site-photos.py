@@ -38,6 +38,8 @@ PHOTOS = {
     'relocation-collaborateur':  ('relocation-2026.webp', 3/2, .5, 1536),
     # Transfert d'archives (Entreprise) : déménageur Aaction Dem rangeant des boîtes d'archives (photo fournie 2026-11-28)
     'transfert-archives':        ('transfert-archives-2026.webp', 3/2, .5, 1536),
+    # Transfert industriel (Entreprise) : chargement d'une machine dans un camion Aaction Dem (photo fournie 2026-11-28)
+    'transfert-industriel':      ('transfert-industriel-2026.webp', 3/2, .5, 1536),
     'demenagement-metz':         ('cd448d_d325539bdac245539ea39928a3faf0fe~mv2.jpg', 3/2, .5, 1536),
     # Hero Thionville : photo fournie (déménageur portant des cartons Aaction Dem dans une rue commerçante)
     'demenagement-thionville':   ('thionville-hero-2026.webp', None, .5, 1536),  # version t-shirt rouge (2026-11)

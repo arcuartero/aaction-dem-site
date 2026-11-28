@@ -255,6 +255,14 @@
       "source": "site",
       "alt": "Déménageur Aaction Dem plaçant des boîtes d’archives numérotées sur un chariot",
       "prompt": ""
+    },
+    {
+      "name": "transfert-industriel",
+      "format": "webp",
+      "size": "1536x1024",
+      "source": "site",
+      "alt": "Déménageurs Aaction Dem chargeant une machine industrielle dans un camion à hayon",
+      "prompt": ""
     }
   ]
 }
