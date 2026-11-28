@@ -877,9 +877,10 @@ ul.plain li{margin-bottom:.5rem}
 .cols2{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 4rem;font-size:1.05rem;line-height:1.75}
 .cols2 p{margin:0}
 @media (max-width:860px){.cols2{grid-template-columns:1fr}}
-/* Page sans en-tête : H1 seul en haut de la première section */
-.ptop{margin-bottom:2rem}
-.ptop h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;text-transform:uppercase;color:var(--red,#d9402b);margin:0}
-/* Logo Google en haut à droite de chaque avis */
-.review__g{position:absolute;top:1.1rem;right:1.1rem;width:22px;height:22px}
-.review .review__who{padding-right:2rem}
+/* Services : en-tête vert centré (style Formules) */
+.shero>.wrap{padding:4rem 0 4.5rem}
+.shero .fhero__head{max-width:56rem;margin:0 auto}
+.shero .fhero__head p{margin:0 0 1rem;opacity:.95}
+.shero .fhero__head a:not(.btn){color:#fff;text-decoration:underline}
+.shero .fhero__head strong{color:#fff}
+.shero .btn{margin-top:1rem}

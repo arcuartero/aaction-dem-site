@@ -953,8 +953,8 @@ await simple('/politique-de-cookies/', 'Politique de cookies | Aaction Dem', 'Po
     "Transfert d'archives": 'transfert-archives', 'Relocation': 'relocation-collaborateur', 'Transfert de matériel spécifique': 'monte-meuble-rue'
   };
   // Boutons de l'en-tête repris de l'ancien site (sinon « Devis gratuit »)
-  // Pages sans en-tête (ni photo ni bouton) : seulement le H1, puis le contenu (demande du client)
-  const NO_HERO = ['/services-demenagement/'];
+  // En-tête vert sans photo, centré, dans le style de la page Formules (H1 + paragraphes d'introduction + bouton)
+  const GREEN_HERO = ['/services-demenagement/'];
   const HERO_CTAS = { '/entreprise/': [['Demande de devis', '#devis', 'btn--white'], ['Ou laissez-nous vous rappeler', '/contact/', 'btn--ghost']] };
   // Côté de la première photo à côté d'un texte (1 = photo à gauche, comme sur l'ancien site)
   const FIRST_SIDE = { '/entreprise/': 1, '/qui-sommes-nous/': 1 };
@@ -1086,8 +1086,9 @@ await simple('/politique-de-cookies/', 'Politique de cookies | Aaction Dem', 'Po
     const heroP = [];
     const hi = [...hero.items];
     if (hi[0]?.k === 'p' && tx(hi[0].v).length <= 320 && !pairsAt(hi, 0).length) heroP.push(hi.shift());
+    if (GREEN_HERO.includes(p)) while (hi[0]?.k === 'p' && tx(hi[0].v).length > 100) heroP.push(hi.shift());
     // Courte mention juste après (ex. « Sécurisé 24h/24 et 7j/7 ») : petit détail sous le bouton principal de l'en-tête
-    const heroNote = hi[0]?.k === 'p' && tx(hi[0].v).length <= 40 && heroP.length ? hi.shift() : null;
+    const heroNote = !GREEN_HERO.includes(p) && hi[0]?.k === 'p' && tx(hi[0].v).length <= 40 && heroP.length ? hi.shift() : null;
     const noteHtml = heroNote ? `<p class="phero__note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>${tx(heroNote.v)}</p>` : '';
     const lux = p === '/demenagement-luxembourg/' ? `<p class="langlink"><a href="${EN_LUX}" hreflang="en" lang="en">Moving in Luxembourg? Read this page in English →</a></p>` : '';
     let html;
@@ -1225,12 +1226,7 @@ ${chips.length ? `<div class="gm__chips">${chips.map((x) => tag(x)).join('')}</d
       const pick = ['white', 'cream', 'pink'].find((k) => k !== prev && k !== next);
       blocksOut[i] = blocksOut[i].replace(/^<section class="sec[^"]*"/, (m) => m.replace(/ ?sec--(cream|pink|green)/g, '').replace('class="sec', `class="sec${BG[pick]}`));
     }
-    if (NO_HERO.includes(p)) {
-      const top = `<div class="ptop">${pre.map((x) => tag(x, 'hero__kicker')).join('')}${tag(hero.h)}${subs.map((s) => tag(s, 'phero__sub')).join('')}</div>${heroP.map((x) => tag(x)).join('')}`;
-      if (blocksOut[0]?.startsWith('<section class="sec')) blocksOut[0] = blocksOut[0].replace('<div class="wrap">', `<div class="wrap">${top}`);
-      else blocksOut.unshift(`<section class="sec"><div class="wrap">${top}</div></section>`);
-      html = '';
-    }
+    if (GREEN_HERO.includes(p)) html = `<section class="phero phero--green fhero shero"><div class="wrap"><div class="fhero__head">${pre.map((x) => tag(x, 'hero__kicker')).join('')}${tag(hero.h)}${subs.map((s) => tag(s, 'phero__sub')).join('')}${heroP.map((x) => tag(x)).join('')}<a class="btn btn--white" href="${cta}">Devis gratuit ${ic.arrow}</a></div></div></section>`;
     return { html: html + blocksOut.join('\n'), secs };
   };
 
