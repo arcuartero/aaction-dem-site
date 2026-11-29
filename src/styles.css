@@ -897,7 +897,7 @@ ul.plain li{margin-bottom:.5rem}
 .chero .chero__lead:has(+.chero__lead--2){margin-bottom:1rem}
 .chero .chero__lead--2{margin-top:0}
 /* Avis : preuve sociale sous le bouton de l'en-tête (pastilles superposées) */
-.aproof{display:flex;align-items:center;gap:1rem;margin-top:1.8rem;flex-wrap:wrap}
+.aproof{display:flex;align-items:center;gap:1rem;margin:.4rem 0 1.6rem;flex-wrap:wrap}
 .aproof__faces{display:flex;list-style:none;margin:0;padding:0 0 0 12px}
 .aproof__f{width:46px;height:46px;margin-left:-12px;border-radius:50%;border:3px solid var(--coral);display:grid;place-items:center;font-weight:700;font-size:.85rem;color:#fff;background:var(--green)}
 .aproof__f--1{background:#fff;color:var(--green)}
@@ -909,3 +909,4 @@ ul.plain li{margin-bottom:.5rem}
 /* Avis : boutons du bas (devis + plus d'avis sur la fiche Google de Knutange) */
 .avis__ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
 .avis__ctas .btn--outline-red{background:#fff}
+.avis__ctas .btn--outline-red:hover,.avis__ctas .btn--outline-red:focus-visible{background:var(--cta);border-color:var(--cta);color:#fff}
