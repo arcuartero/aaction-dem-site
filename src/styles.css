@@ -896,3 +896,13 @@ ul.plain li{margin-bottom:.5rem}
 /* Contact : second paragraphe d'introduction, collé au premier */
 .chero .chero__lead:has(+.chero__lead--2){margin-bottom:1rem}
 .chero .chero__lead--2{margin-top:0}
+/* Avis : preuve sociale sous le bouton de l'en-tête (pastilles superposées) */
+.aproof{display:flex;align-items:center;gap:1rem;margin-top:1.8rem;flex-wrap:wrap}
+.aproof__faces{display:flex;list-style:none;margin:0;padding:0 0 0 12px}
+.aproof__f{width:46px;height:46px;margin-left:-12px;border-radius:50%;border:3px solid var(--coral);display:grid;place-items:center;font-weight:700;font-size:.85rem;color:#fff;background:var(--green)}
+.aproof__f--1{background:#fff;color:var(--green)}
+.aproof__f--2{background:var(--navy,#15235b)}
+.aproof__more{background:#fff;color:var(--cta);font-size:.78rem}
+.phero .aproof__t{margin:0;font-size:.95rem!important;line-height:1.35!important;font-weight:400!important}
+.aproof__t strong{font-weight:700}
+.aproof__stars{color:#ffd24a;letter-spacing:.08em;margin-right:.45rem}
