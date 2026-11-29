@@ -906,3 +906,6 @@ ul.plain li{margin-bottom:.5rem}
 .phero .aproof__t{margin:0;font-size:.95rem!important;line-height:1.35!important;font-weight:400!important}
 .aproof__t strong{font-weight:700}
 .aproof__stars{color:#ffd24a;letter-spacing:.08em;margin-right:.45rem}
+/* Avis : boutons du bas (devis + plus d'avis sur la fiche Google de Knutange) */
+.avis__ctas{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.avis__ctas .btn--outline-red{background:#fff}

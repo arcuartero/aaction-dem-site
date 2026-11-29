@@ -1263,7 +1263,7 @@ ${chips.length ? `<div class="gm__chips">${chips.map((x) => tag(x)).join('')}</d
     return `<section class="phero"><div class="wrap phero__in"><div>${tag(h1)}${tag(intro)}<a class="btn btn--white" href="/contact/">Devis gratuit ${ic.arrow}</a>${proof}</div>
   <div class="phero__img">${img('avis-clients', { eager: true, sizes: '(max-width: 860px) 100vw, 520px' })}</div></div></section>
 <section class="sec sec--pink"><div class="wrap"><div class="rgrid">${rv.map((r) => `<figure class="review">${gMark}<div class="review__who"><span class="review__ini" aria-hidden="true">${r.ini}</span><figcaption><strong>${r.name}</strong></figcaption></div><div class="stars" role="img" aria-label="5 étoiles sur 5">★★★★★</div><blockquote>${r.txt.map((x) => `<p>${x}</p>`).join('')}</blockquote></figure>`).join('')}</div>
-<p class="center"><a class="btn btn--red" href="/contact/">Demander un devis gratuit</a></p></div></section>`;
+<p class="center avis__ctas"><a class="btn btn--red" href="/contact/">Demander un devis gratuit</a><a class="btn btn--outline-red" href="https://maps.app.goo.gl/3YPv9JaygqD7qFwaA" target="_blank" rel="noopener">Voir plus d’avis sur Google ${ic.arrow}</a></p></div></section>`;
   };
   // Extrait d'un article : début de son premier paragraphe (texte de l'ancien site), coupé proprement vers 190 caractères
   const excerptOf = (slug) => {
