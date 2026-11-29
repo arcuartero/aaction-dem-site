@@ -47,10 +47,10 @@ node scripts/serve.mjs 4321
 - Para cambiar un texto de esas páginas, editar el JSON correspondiente. Las páginas que no existían en Wix (Knutange, formules, blog, CGV, inglés) siguen usando `src/content.mjs`.
 - Páginas legales: texto de Wix + lo legalmente obligatorio que faltaba en Wix (hébergeur, médiateur y lista real de cookies), sin títulos añadidos.
 
-## Publicar (automático)
+## Publicación
 - Repositorio: https://github.com/arcuartero/aaction-dem-site
-- Web pública: https://www.admastr.com/aaction-dem-site/
-- Cada `git push` a `main` lanza `.github/workflows/deploy-pages.yml`, que construye la web y la publica en GitHub Pages en 1-2 minutos. También se reconstruye cada día a las 04:15 UTC (avis Google).
+- **Ya no se publica en GitHub Pages.** Antes aparecía en https://www.admastr.com/aaction-dem-site/; ahora `.github/workflows/unpublish-pages.yml` publica allí un sitio vacío (404, noindex) y la web no se reconstruye ni con cada push ni a diario. Para quitar la publicación por completo: *Settings › Pages* → desactivar GitHub Pages.
+- Para volver a publicarla, usa Netlify (`netlify.toml` ya está configurado) o un dominio propio.
 - **Indexación:** todas las páginas están en `noindex, nofollow`. Para la puesta en línea definitiva, crea la variable de repositorio `SITE_INDEXABLE = 1` (*Settings › Secrets and variables › Actions › Variables*).
 - **Formularios:** GitHub Pages no procesa formularios. Para recibir las solicitudes de presupuesto y de «rappel», crea un formulario en Formspree (u otro servicio) y pon su URL en la variable de repositorio `FORM_ACTION`. En Netlify funcionan tal cual (Netlify Forms).
 - Las cabeceras de seguridad de `dist/_headers` solo se aplican en Netlify / Cloudflare Pages.
