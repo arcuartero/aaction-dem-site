@@ -1,0 +1,38 @@
+# Retire le site de GitHub Pages (il apparaissait sous https://www.admastr.com/aaction-dem-site/).
+# Publie un site vide : toutes les URL renvoient une erreur 404 en « noindex ».
+# Le site n'est plus reconstruit ni publié automatiquement (ni à chaque push, ni chaque jour).
+# Pour supprimer complètement la publication : Settings > Pages > désactiver GitHub Pages.
+name: Retirer le site de GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/unpublish-pages.yml"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  unpublish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Site vide (404 noindex)
+        run: |
+          mkdir -p empty
+          printf '%s\n' '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><title>Page introuvable</title></head><body><p>Page introuvable.</p></body></html>' > empty/404.html
+          printf 'User-agent: *\nDisallow:\n' > empty/robots.txt
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: empty
+      - id: deployment
+        uses: actions/deploy-pages@v4
